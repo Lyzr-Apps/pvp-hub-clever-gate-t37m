@@ -1,0 +1,28 @@
+{
+  "agent_name": "Shop & Trade Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response_text": "string",
+    "items": [
+      {
+        "name": "string",
+        "price": "number",
+        "rarity": "string",
+        "category": "string",
+        "description": "string"
+      }
+    ],
+    "trades": [
+      {
+        "id": "string",
+        "offering_player": "string",
+        "item_offered": "string",
+        "item_wanted": "string",
+        "status": "string"
+      }
+    ],
+    "action_result": "string"
+  }
+}

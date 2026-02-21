@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "shop_trade_agent": {
+      "agent_id": "69999707c0124996c6a94b48",
+      "name": "Shop & Trade Assistant Agent"
+    },
+    "stats_leaderboard_agent": {
+      "agent_id": "699997078358f4c926898240",
+      "name": "Stats & Leaderboard Agent"
+    },
+    "game_guide_agent": {
+      "agent_id": "6999970882d9195c9e524ce6",
+      "name": "Game Guide Agent",
+      "rag_id": "699996d53dc9e9e528270e30"
+    }
+  }
+}

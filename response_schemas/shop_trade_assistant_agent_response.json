@@ -1,0 +1,52 @@
+{
+  "agent_name": "Shop & Trade Assistant Agent",
+  "agent_id": "69999707c0124996c6a94b48",
+  "description": "Assists players with browsing shop items, checking prices, initiating purchases, posting trade listings, and finding trade matches. Processes natural language requests about inventory and trading.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_text": "string",
+    "items": [
+      {
+        "name": "string",
+        "price": "number",
+        "rarity": "string",
+        "category": "string",
+        "description": "string"
+      }
+    ],
+    "trades": [
+      {
+        "id": "string",
+        "offering_player": "string",
+        "item_offered": "string",
+        "item_wanted": "string",
+        "status": "string"
+      }
+    ],
+    "action_result": "string"
+  },
+  "example_response": {
+    "response_text": "The main text response to the player",
+    "items": [
+      {
+        "name": "sample string",
+        "price": 0,
+        "rarity": "sample string",
+        "category": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "trades": [
+      {
+        "id": "sample string",
+        "offering_player": "sample string",
+        "item_offered": "sample string",
+        "item_wanted": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "action_result": "Result of any action taken (purchase, trade post, etc.)"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "agent_name": "Game Guide Agent",
+  "agent_id": "6999970882d9195c9e524ce6",
+  "description": "Serves as an interactive guide providing information about game modes, maps, kits, PvP mechanics, server rules, commands, and tips for improving at practice PvP.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_text": "string",
+    "info_cards": [
+      {
+        "info_type": "string",
+        "title": "string",
+        "content": "string",
+        "details": [
+          "string"
+        ]
+      }
+    ]
+  },
+  "example_response": {
+    "response_text": "The main text response to the player",
+    "info_cards": [
+      {
+        "info_type": "sample string",
+        "title": "sample string",
+        "content": "sample string",
+        "details": [
+          "sample string"
+        ]
+      }
+    ]
+  }
+}

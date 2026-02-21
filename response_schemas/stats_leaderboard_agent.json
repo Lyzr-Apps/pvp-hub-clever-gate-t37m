@@ -1,0 +1,50 @@
+{
+  "agent_name": "Stats & Leaderboard Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response_text": "string",
+    "leaderboard": [
+      {
+        "rank": "number",
+        "player_name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number"
+      }
+    ],
+    "personal_stats": {
+      "total_kills": "number",
+      "total_deaths": "number",
+      "kd_ratio": "number",
+      "highest_streak": "number",
+      "current_elo": "number",
+      "games_played": "number",
+      "rank": "number",
+      "trend": "string"
+    },
+    "comparison": {
+      "player1": {
+        "name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number",
+        "games_played": "number"
+      },
+      "player2": {
+        "name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number",
+        "games_played": "number"
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "agent_name": "Stats & Leaderboard Agent",
+  "agent_id": "699997078358f4c926898240",
+  "description": "Answers player queries about leaderboard rankings, personal stats (kills, deaths, K/D, win streaks, elo), player comparisons, and performance trends over time.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_text": "string",
+    "leaderboard": [
+      {
+        "rank": "number",
+        "player_name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number"
+      }
+    ],
+    "personal_stats": {
+      "total_kills": "number",
+      "total_deaths": "number",
+      "kd_ratio": "number",
+      "highest_streak": "number",
+      "current_elo": "number",
+      "games_played": "number",
+      "rank": "number",
+      "trend": "string"
+    },
+    "comparison": {
+      "player1": {
+        "name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number",
+        "games_played": "number"
+      },
+      "player2": {
+        "name": "string",
+        "kills": "number",
+        "deaths": "number",
+        "kd_ratio": "number",
+        "elo": "number",
+        "win_streak": "number",
+        "games_played": "number"
+      }
+    }
+  },
+  "example_response": {
+    "response_text": "The main text response to the player",
+    "leaderboard": [
+      {
+        "rank": 0,
+        "player_name": "sample string",
+        "kills": 0,
+        "deaths": 0,
+        "kd_ratio": 0,
+        "elo": 0,
+        "win_streak": 0
+      }
+    ],
+    "personal_stats": {
+      "total_kills": 0,
+      "total_deaths": 0,
+      "kd_ratio": 0,
+      "highest_streak": 0,
+      "current_elo": 0,
+      "games_played": 0,
+      "rank": 0,
+      "trend": "sample string"
+    },
+    "comparison": {
+      "player1": {
+        "name": "sample string",
+        "kills": 0,
+        "deaths": 0,
+        "kd_ratio": 0,
+        "elo": 0,
+        "win_streak": 0,
+        "games_played": 0
+      },
+      "player2": {
+        "name": "sample string",
+        "kills": 0,
+        "deaths": 0,
+        "kd_ratio": 0,
+        "elo": 0,
+        "win_streak": 0,
+        "games_played": 0
+      }
+    }
+  }
+}

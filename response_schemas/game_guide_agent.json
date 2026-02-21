@@ -1,0 +1,20 @@
+{
+  "agent_name": "Game Guide Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "schema": {
+    "response_text": "string",
+    "info_cards": [
+      {
+        "info_type": "string",
+        "title": "string",
+        "content": "string",
+        "details": [
+          "string"
+        ]
+      }
+    ]
+  }
+}

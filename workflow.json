@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Player Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "shop_trade_agent",
+      "type": "Agent",
+      "label": "Shop & Trade Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "stats_leaderboard_agent",
+      "type": "Agent",
+      "label": "Stats & Leaderboard Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "game_guide_agent",
+      "type": "Agent",
+      "label": "Game Guide Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "shop_trade_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "stats_leaderboard_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "game_guide_agent"
+    }
+  ]
+}
